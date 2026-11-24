@@ -1,0 +1,7 @@
+earthengine-api==1.7.50
+google-cloud-storage
+pyproj
+pystac
+pystac-client
+rasterio==1.5.2
+shapely
